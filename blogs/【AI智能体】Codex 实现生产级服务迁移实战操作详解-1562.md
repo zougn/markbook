@@ -2,7 +2,7 @@
 title: "【AI智能体】Codex 实现生产级服务迁移实战操作详解"
 url: "https://blog.csdn.net/zhangcongyi420/article/details/169366438"
 bookmark_id: "1562"
-captured_at: "2026-12-01T15:44:09.297Z"
+captured_at: "2026-12-01T15:46:14.026Z"
 ---
 
 # 【AI智能体】Codex 实现生产级服务迁移实战操作详解
