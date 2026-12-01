@@ -2,7 +2,7 @@
 title: "【AI智能体】Codex 实现生产级服务迁移实战操作详解"
 url: "https://blog.csdn.net/zhangcongyi420/article/details/169366438"
 bookmark_id: "1559"
-captured_at: "2026-12-01T15:05:45.618Z"
+captured_at: "2026-12-01T15:06:06.102Z"
 ---
 
 # 【AI智能体】Codex 实现生产级服务迁移实战操作详解
@@ -13,7 +13,7 @@ captured_at: "2026-12-01T15:05:45.618Z"
                 ·
                 置顶
                 ·
-                830 阅读
+                831 阅读
 
                   ·
                   ![](https://csdnimg.cn/release/blogv2/dist/pc/img/newHeart2023Active.png)
@@ -846,15 +846,15 @@ AI给的实施方案一定需要做严格的审查，一方面可能存在AI考�
 			](https://blog.csdn.net/weixin_29039773/article/details/170535696)
 
 				[
-					鸿蒙5.0进阶开发：UI开发-不依赖UI组件的全局自定义弹出框 (openCustomDialog)（推荐）
-				](https://blog.csdn.net/ayomqaq/article/details/144652010)
+					STM32F4三重ADC+DMA双缓冲*实战*：用CubeMX搞定同步采样，告别数据覆盖烦恼
+				](https://blog.csdn.net/weixin_30627341/article/details/97181607)
 
-					[AyomQAQ的博客](https://blog.csdn.net/AyomQAQ)
+					[weixin_30627341的博客](https://blog.csdn.net/weixin_30627341)
 
-					12-22
+					06-04
 					![](https://csdnimg.cn/release/blogv2/dist/pc/img/readCountWhite.png)
-					1857
+					365
 
 			[
-				本文介绍通过入参形式为ComponentContent创建自定义弹出框............
-			](https://blog.csdn.net/ayomqaq/article/details/144652010)
+				本文详细介绍了STM32F4三重ADC与DMA双缓冲技术的*实战*应用，通过CubeMX配置*实现*同步采样，解决数据覆盖问题。内容涵盖硬件架构解析、CubeMX工程配置、双缓冲*实现*技巧及调试优化方法，适用于电机控制、电力监测等需要高精度多通道信号采集的场景。
+			](https://blog.csdn.net/weixin_30627341/article/details/97181607)
