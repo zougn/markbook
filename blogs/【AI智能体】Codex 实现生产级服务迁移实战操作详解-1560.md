@@ -2,7 +2,7 @@
 title: "【AI智能体】Codex 实现生产级服务迁移实战操作详解"
 url: "https://blog.csdn.net/zhangcongyi420/article/details/169366438"
 bookmark_id: "1560"
-captured_at: "2026-12-01T15:14:32.079Z"
+captured_at: "2026-12-01T15:22:14.658Z"
 ---
 
 # 【AI智能体】Codex 实现生产级服务迁移实战操作详解
@@ -13,7 +13,7 @@ captured_at: "2026-12-01T15:14:32.079Z"
                 ·
                 置顶
                 ·
-                835 阅读
+                839 阅读
 
                   ·
                   ![](https://csdnimg.cn/release/blogv2/dist/pc/img/newHeart2023Active.png)
@@ -846,16 +846,15 @@ AI给的实施方案一定需要做严格的审查，一方面可能存在AI考�
 			](https://blog.csdn.net/weixin_29039773/article/details/170535696)
 
 				[
-					西电计科数据库系统期末复习笔记
-				](https://blog.csdn.net/qq_45717425/article/details/123751060)
+					快速玩转 Llama2！机器学习 P*AI* 最佳实践（一）&mdash;低代码 Lora 微调及部署
+				](https://blog.csdn.net/yunqiinsight/article/details/132019106)
 
-					[Polaris的博客](https://blog.csdn.net/qq_45717425)
+					[阿里云云栖号](https://blog.csdn.net/yunqiinsight)
 
-					03-26
+					07-31
 					![](https://csdnimg.cn/release/blogv2/dist/pc/img/readCountWhite.png)
-					8613
+					1769
 
 			[
-				本人西电19计科，数据库系统98，这是复习期间整理的笔记，基本涵盖了课程全部重点，有需要的学弟学妹可以在复习的时候参考一下。
-
-			](https://blog.csdn.net/qq_45717425/article/details/123751060)
+				本实践将采用阿里云机器学习平台P*AI*-快速开始模块针对 Llama-2-7b-chat 进行开发。P*AI*-快速开始支持基于开源模型的低代码训练、布署和推理全流程，适合想要快速开箱体验预训练模型的开发者。
+			](https://blog.csdn.net/yunqiinsight/article/details/132019106)
