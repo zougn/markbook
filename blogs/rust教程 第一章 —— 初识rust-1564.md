@@ -2,7 +2,7 @@
 title: "rust教程 第一章 —— 初识rust"
 url: "https://blog.csdn.net/weixin_50964512/article/details/130138973"
 bookmark_id: "1564"
-captured_at: "2026-12-02T11:23:59.627Z"
+captured_at: "2026-12-02T11:28:30.608Z"
 ---
 
 # rust教程 第一章 —— 初识rust
